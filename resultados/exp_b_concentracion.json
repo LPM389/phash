@@ -1,0 +1,10 @@
+{
+  "umbral": 10,
+  "pares": 3989,
+  "imagenes_en_algun_par": 4783,
+  "imagenes_en_un_solo_par": 3724,
+  "maximo_de_pares_de_una_imagen": 27,
+  "imagenes_mas_repetidas": 100,
+  "pares_con_alguna_de_las_mas_repetidas": 977,
+  "pares_aislados": 1387
+}

@@ -1,0 +1,19 @@
+{
+  "imagenes_procesadas": 5000,
+  "duplicados_exactos_eliminados": 0,
+  "imagenes": 5000,
+  "pares": 12497500,
+  "media_bits": 31.430353110622125,
+  "desviacion_bits": 4.139755813641322,
+  "media_norm": 0.4910992673534707,
+  "desviacion_norm": 0.06468368458814566,
+  "distancia_min": 8,
+  "distancia_max": 52,
+  "pares_con_distancia_impar": 0,
+  "huellas_distintas": 5000,
+  "huellas_con_peso_distinto_de_32": 0,
+  "proporcion_unos_bit_0": 1.0,
+  "pares_listados": 7,
+  "pares_listados_posible_casi_duplicado": 0,
+  "umbral_listado": 10
+}

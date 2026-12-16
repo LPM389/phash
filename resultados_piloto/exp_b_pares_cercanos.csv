@@ -1,0 +1,8 @@
+distancia,distancia_aux_256,posible_casi_duplicado,id_a,id_b,url_a,url_b
+8,120,no,999cbf1d39681073,eb6c11049d5a6fc4,https://open-images-dataset.s3.amazonaws.com/test/999cbf1d39681073.jpg,https://open-images-dataset.s3.amazonaws.com/test/eb6c11049d5a6fc4.jpg
+8,108,no,5ec00716abadd178,5b3a1f0401e5ed7e,https://open-images-dataset.s3.amazonaws.com/validation/5ec00716abadd178.jpg,https://open-images-dataset.s3.amazonaws.com/test/5b3a1f0401e5ed7e.jpg
+10,110,no,c59c64650f3d720c,0620fe4c9e29ab20,https://open-images-dataset.s3.amazonaws.com/test/c59c64650f3d720c.jpg,https://open-images-dataset.s3.amazonaws.com/test/0620fe4c9e29ab20.jpg
+10,118,no,f70169cae0b7e902,8c73f6483daa72cf,https://open-images-dataset.s3.amazonaws.com/test/f70169cae0b7e902.jpg,https://open-images-dataset.s3.amazonaws.com/test/8c73f6483daa72cf.jpg
+10,122,no,6e72f7613585dd7a,f1a3655fcbb6bace,https://open-images-dataset.s3.amazonaws.com/test/6e72f7613585dd7a.jpg,https://open-images-dataset.s3.amazonaws.com/validation/f1a3655fcbb6bace.jpg
+10,78,no,f6fdb802328c6014,93f6ba6bea6d38f4,https://open-images-dataset.s3.amazonaws.com/test/f6fdb802328c6014.jpg,https://open-images-dataset.s3.amazonaws.com/test/93f6ba6bea6d38f4.jpg
+10,114,no,d62d6b08a4fc54ee,60eb7524ed12fdc5,https://open-images-dataset.s3.amazonaws.com/test/d62d6b08a4fc54ee.jpg,https://open-images-dataset.s3.amazonaws.com/test/60eb7524ed12fdc5.jpg

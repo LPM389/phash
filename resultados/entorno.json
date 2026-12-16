@@ -1,0 +1,85 @@
+{
+  "version_codigo": "0.4.1",
+  "python": "3.9.6",
+  "plataforma": "macOS-13.7.8-x86_64-i386-64bit",
+  "procesadores": 4,
+  "numpy": "2.0.2",
+  "pillow": "11.3.0",
+  "scipy": "1.13.1",
+  "imagehash": "4.3.2",
+  "semilla": 20261114,
+  "transformaciones": {
+    "jpeg_90": [
+      "jpeg",
+      90
+    ],
+    "jpeg_70": [
+      "jpeg",
+      70
+    ],
+    "jpeg_50": [
+      "jpeg",
+      50
+    ],
+    "jpeg_30": [
+      "jpeg",
+      30
+    ],
+    "jpeg_10": [
+      "jpeg",
+      10
+    ],
+    "recorte_02": [
+      "recorte",
+      0.02
+    ],
+    "recorte_05": [
+      "recorte",
+      0.05
+    ],
+    "recorte_10": [
+      "recorte",
+      0.1
+    ],
+    "recorte_20": [
+      "recorte",
+      0.2
+    ],
+    "escala_025": [
+      "escala",
+      0.25
+    ],
+    "escala_050": [
+      "escala",
+      0.5
+    ],
+    "escala_075": [
+      "escala",
+      0.75
+    ],
+    "escala_150": [
+      "escala",
+      1.5
+    ],
+    "escala_200": [
+      "escala",
+      2.0
+    ],
+    "ruido_02": [
+      "ruido",
+      2
+    ],
+    "ruido_05": [
+      "ruido",
+      5
+    ],
+    "ruido_10": [
+      "ruido",
+      10
+    ],
+    "ruido_20": [
+      "ruido",
+      20
+    ]
+  }
+}

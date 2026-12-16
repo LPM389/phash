@@ -1,0 +1,148 @@
+{
+  "imagenes": 99995,
+  "proporcion_esperada": 0.49206349206349204,
+  "posiciones_a_mas_de": {
+    "0.01": 21,
+    "0.02": 11
+  },
+  "posiciones_mas_alejadas": [
+    {
+      "posicion": 8,
+      "fila_dct": 1,
+      "columna_dct": 0,
+      "proporcion_unos": 0.6242
+    },
+    {
+      "posicion": 10,
+      "fila_dct": 1,
+      "columna_dct": 2,
+      "proporcion_unos": 0.4146
+    },
+    {
+      "posicion": 34,
+      "fila_dct": 4,
+      "columna_dct": 2,
+      "proporcion_unos": 0.4569
+    },
+    {
+      "posicion": 26,
+      "fila_dct": 3,
+      "columna_dct": 2,
+      "proporcion_unos": 0.5216
+    },
+    {
+      "posicion": 32,
+      "fila_dct": 4,
+      "columna_dct": 0,
+      "proporcion_unos": 0.5187
+    },
+    {
+      "posicion": 12,
+      "fila_dct": 1,
+      "columna_dct": 4,
+      "proporcion_unos": 0.4656
+    },
+    {
+      "posicion": 18,
+      "fila_dct": 2,
+      "columna_dct": 2,
+      "proporcion_unos": 0.4662
+    },
+    {
+      "posicion": 20,
+      "fila_dct": 2,
+      "columna_dct": 4,
+      "proporcion_unos": 0.4691
+    },
+    {
+      "posicion": 16,
+      "fila_dct": 2,
+      "columna_dct": 0,
+      "proporcion_unos": 0.5142
+    },
+    {
+      "posicion": 36,
+      "fila_dct": 4,
+      "columna_dct": 4,
+      "proporcion_unos": 0.4714
+    }
+  ],
+  "correlacion_esperada": -0.016129032258064516,
+  "parejas_de_posiciones": 1953,
+  "parejas_con_correlacion_mayor_de": {
+    "0.1": 62,
+    "0.2": 19
+  },
+  "parejas_mas_relacionadas": [
+    {
+      "posiciones": [
+        2,
+        16
+      ],
+      "correlacion": 0.2849
+    },
+    {
+      "posiciones": [
+        2,
+        18
+      ],
+      "correlacion": -0.3052
+    },
+    {
+      "posiciones": [
+        4,
+        20
+      ],
+      "correlacion": -0.2956
+    },
+    {
+      "posiciones": [
+        6,
+        22
+      ],
+      "correlacion": -0.2821
+    },
+    {
+      "posiciones": [
+        32,
+        34
+      ],
+      "correlacion": -0.2633
+    },
+    {
+      "posiciones": [
+        16,
+        18
+      ],
+      "correlacion": -0.2543
+    },
+    {
+      "posiciones": [
+        48,
+        50
+      ],
+      "correlacion": -0.2493
+    },
+    {
+      "posiciones": [
+        7,
+        23
+      ],
+      "correlacion": -0.2453
+    },
+    {
+      "posiciones": [
+        5,
+        21
+      ],
+      "correlacion": -0.2415
+    },
+    {
+      "posiciones": [
+        14,
+        30
+      ],
+      "correlacion": -0.2406
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "sesiones": 1,
+  "primera_sesion": "2026-12-10 14:11:39",
+  "ultima_sesion": "2026-12-10 21:45:47",
+  "imagenes_correctas": 100000,
+  "de_ellas_con_transformaciones": 20000,
+  "intentos_con_error": 0,
+  "segundos_huellas": 27248.1,
+  "horas_huellas": 7.57,
+  "imagenes_por_segundo": 3.67,
+  "procesos": [
+    8
+  ],
+  "versiones": [
+    "python 3.9.6; numpy 2.0.2; pillow 11.3.0; scipy 1.13.1; imagehash 4.3.2; tfg 0.2.0"
+  ],
+  "segundos_experimento_b": 63.8
+}

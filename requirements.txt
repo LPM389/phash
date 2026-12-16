@@ -1,0 +1,7 @@
+# La versión de ImageHash se fija porque define el algoritmo evaluado.
+# Las versiones exactas del resto quedan registradas en resultados/entorno.json.
+imagehash==4.3.2
+numpy>=1.26
+Pillow>=10.0
+scipy>=1.11
+matplotlib>=3.8

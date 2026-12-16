@@ -1,0 +1,23 @@
+{
+  "imagenes_en_muestra": 100000,
+  "imagenes_no_procesadas": 0,
+  "imagenes_procesadas": 100000,
+  "duplicados_exactos_eliminados": 5,
+  "imagenes": 99995,
+  "pares": 4999450015,
+  "media_bits": 31.428214956160534,
+  "desviacion_bits": 4.1445522460199244,
+  "media_norm": 0.49106585869000835,
+  "desviacion_norm": 0.06475862884406132,
+  "distancia_min": 0,
+  "distancia_max": 62,
+  "pares_con_distancia_impar": 99994,
+  "huellas_distintas": 99976,
+  "huellas_con_peso_distinto_de_32": 7,
+  "proporcion_unos_bit_0": 0.99997999899995,
+  "pares_listados": 3989,
+  "pares_listados_posible_casi_duplicado": 134,
+  "umbral_listado": 10,
+  "pares_hasta_umbral_listado": 3989,
+  "segundos_calculo": 63.8
+}
